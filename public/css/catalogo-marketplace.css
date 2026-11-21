@@ -211,6 +211,25 @@
     -webkit-line-clamp: 2;
 }
 
+.contenedor .contenedor-items .item .producto-card-detalle {
+    display: flex;
+    flex: 1 0 auto;
+    min-height: 0;
+    flex-direction: column;
+    color: inherit;
+    text-decoration: none;
+}
+
+.contenedor .contenedor-items .item .producto-card-detalle:hover .titulo-item {
+    color: #a70207;
+}
+
+.contenedor .contenedor-items .item .producto-card-detalle:focus-visible {
+    border-radius: 10px;
+    outline: 3px solid #ffcc00;
+    outline-offset: 4px;
+}
+
 .contenedor .contenedor-items .item .img-catalogo {
     display: block;
     width: 100%;

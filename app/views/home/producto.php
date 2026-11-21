@@ -37,6 +37,7 @@
                         data-imagen="<?= e(productImageUrl($producto['imagen'])) ?>"
                         data-precio="<?= e($producto['valorProducto']) ?>"
                         data-idproducto="<?= e($producto['idProducto']) ?>"
+                        data-vendedor="<?= e($producto['tenantNombre'] ?? '') ?>"
                         onclick="agregarAlCarrito(this)">Agregar al Carrito</button>
                 </div>
             </div>
@@ -60,6 +61,7 @@
                                         data-imagen="<?= e(productImageUrl($sim['imagen'])) ?>"
                                         data-precio="<?= e($sim['valorProducto']) ?>"
                                         data-idproducto="<?= e($sim['idProducto']) ?>"
+                                        data-vendedor="<?= e($sim['tenantNombre'] ?? '') ?>"
                                         onclick="agregarAlCarrito(this)">Agregar al Carrito</button>
                                 </div>
                             <?php endforeach; ?>

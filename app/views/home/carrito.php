@@ -93,6 +93,11 @@ function render() {
             '<span class="carrito-subtotal">' + formatoMoneda(subtotal) + '</span>' +
             '<button type="button" class="carrito-eliminar" title="Eliminar"><i class="fas fa-trash"></i></button>';
 
+        var vendedor = document.createElement('span');
+        vendedor.className = 'vendedor-carrito';
+        vendedor.textContent = 'Vendido por: ' + (item.vendedor || 'No disponible');
+        fila.querySelector('.carrito-info').insertBefore(vendedor, fila.querySelector('.precio-unitario'));
+
         fila.querySelector('.menos').onclick = function () { cambiarCantidad(item.idProducto, -1); };
         fila.querySelector('.mas').onclick = function () { cambiarCantidad(item.idProducto, 1); };
         fila.querySelector('.carrito-eliminar').onclick = function () { eliminarProducto(item.idProducto); };

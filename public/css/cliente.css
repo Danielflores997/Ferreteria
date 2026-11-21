@@ -368,6 +368,11 @@
     color: var(--cl-muted);
 }
 
+.carrito-info .vendedor-carrito {
+    color: var(--cl-muted);
+    font-size: .82rem;
+}
+
 .carrito-cantidad {
     display: flex;
     align-items: center;

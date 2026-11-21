@@ -9,13 +9,15 @@ function agregarAlCarrito(button) {
     var imagen = button.getAttribute('data-imagen');
     var precio = button.getAttribute('data-precio');
     var idProducto = button.getAttribute('data-idproducto');
+    var vendedor = button.getAttribute('data-vendedor') || '';
 
     var carritoProductos = JSON.parse(localStorage.getItem('carritoProductos')) || [];
     var existente = carritoProductos.find(function (p) { return p.idProducto === idProducto; });
     if (existente) {
         existente.cantidad++;
+        existente.vendedor = vendedor || existente.vendedor || '';
     } else {
-        carritoProductos.push({ idProducto: idProducto, titulo: titulo, imagen: imagen, precio: precio, cantidad: 1 });
+        carritoProductos.push({ idProducto: idProducto, titulo: titulo, imagen: imagen, precio: precio, vendedor: vendedor, cantidad: 1 });
     }
     localStorage.setItem('carritoProductos', JSON.stringify(carritoProductos));
 

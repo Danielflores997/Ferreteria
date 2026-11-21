@@ -13,7 +13,7 @@
 <body>
 <div class="encabezado">
     <header>
-        <div class="titulo"><h1>FERRETERIA MEISSEN</h1></div>
+        <div class="titulo"><h1>FERRETERÍAS MULTI-TENANT</h1></div>
         <div class="logo"><img src="<?= asset('imagenes/ferreteria.jpeg') ?>" alt="logo ferreteria"></div>
     </header>
     <nav class="navbar">

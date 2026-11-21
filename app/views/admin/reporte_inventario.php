@@ -15,7 +15,7 @@ h1{margin-bottom:4px}
 <body>
 <button class="no-print" onclick="window.print()">Imprimir / PDF</button>
 <a class="no-print" href="<?= url('admin/reporteInventario') ?>">CSV</a>
-<h1>Reporte de Inventario — Ferreteria Meissen</h1>
+<h1>Reporte de Inventario — Ferreterías Multi-Tenant</h1>
 <p>Generado: <?= date('Y-m-d H:i') ?></p>
 <table>
 <tr><th>Código</th><th>Producto</th><th>Precio</th><th>Stock</th><th>Descripción</th><th>Categoría</th></tr>

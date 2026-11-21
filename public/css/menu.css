@@ -8,6 +8,83 @@ body {
     font-family: 'Kanit', sans-serif;
     background-color: whitesmoke;
 }
+
+.encabezado > header.marca-header {
+    display: flex;
+    justify-content: flex-start;
+    min-height: 108px;
+    padding: 18px clamp(18px, 5vw, 72px);
+    background: linear-gradient(115deg, #7d0105 0%, #b6121c 58%, #d52b32 100%);
+    border-bottom: 1px solid rgb(255 255 255 / 18%);
+    box-shadow: inset 0 -1px 0 rgb(65 0 4 / 16%);
+}
+
+.marca-identidad {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.marca-identidad:hover {
+    color: #fff;
+}
+
+.marca-logo {
+    display: grid;
+    width: 70px;
+    height: 70px;
+    flex: 0 0 70px;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid #eceff3;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 7px 20px rgb(26 39 55 / 10%);
+}
+
+.marca-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    object-fit: contain;
+}
+
+.marca-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.encabezado > header .marca-texto h1 {
+    color: #fff;
+    font-size: clamp(1.45rem, 3vw, 2.15rem);
+    font-weight: 800;
+    letter-spacing: -.035em;
+    line-height: 1.1;
+}
+
+.marca-etiqueta {
+    color: #ffe083;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.marca-descripcion {
+    color: rgb(255 255 255 / 82%);
+    font-size: .86rem;
+    line-height: 1.35;
+}
+
+.marca-identidad:focus-visible {
+    border-radius: 12px;
+    outline: 3px solid #ffcc00;
+    outline-offset: 5px;
+}
+
 /* Estilos para el encabezado */
 header {
     background-color: #ed1c23;
@@ -30,15 +107,12 @@ h1 {
 }
 
 nav.navbar {
-    background-color: #a70207;
+    background: linear-gradient(100deg, #8f0710, #b6121c 52%, #8f0710);
     padding: 0;
     height: auto;
-    min-height: 60px;
-    border-style: double;
-    border-color: whitesmoke;
-    border-top: none;
-    border-left: none;
-    border-right: none;
+    min-height: 58px;
+    border: 0;
+    box-shadow: 0 5px 16px rgb(28 19 20 / 16%);
 }
 
 /* Aplica a todos los enlaces del menú, tengan clase o no */
@@ -47,22 +121,28 @@ nav.navbar {
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 4px 0;
+    gap: 5px;
     width: 100%;
-    padding: 10px 16px;
+    padding: 9px 16px;
 }
 
 .lista a {
-    font-size: 18px;
-    color: whitesmoke;
+    border: 0;
+    border-radius: 999px;
+    color: rgb(255 255 255 / 90%);
+    font-size: 15px;
+    font-weight: 600;
     text-decoration: none;
-    padding: 6px 12px;
-    border-right: 2px solid yellow;
+    padding: 9px 13px;
     white-space: nowrap;
+    transition: color .18s ease, background-color .18s ease, transform .18s ease;
 }
 
-.lista a:last-of-type {
-    border-right: none;
+.lista a:not(.btn-login):hover,
+.lista a:not(.btn-login):focus-visible {
+    transform: translateY(-1px);
+    background: rgb(255 255 255 / 13%);
+    color: #fff;
 }
 
 .lista a:hover,
@@ -72,6 +152,10 @@ nav.navbar {
 
 .lista a:visited {
     color: whitesmoke;
+}
+
+.lista a:not(.btn-login):visited:hover {
+    color: #fff;
 }
 
 .lista button.btn-login {
@@ -89,6 +173,52 @@ a:hover {
 
 .encabezado {
     background-color: #fff;
+}
+
+@media (max-width: 600px) {
+    .encabezado > header.marca-header {
+        min-height: 88px;
+        padding: 12px 16px;
+    }
+
+    .marca-identidad {
+        gap: 12px;
+    }
+
+    .marca-logo {
+        width: 58px;
+        height: 58px;
+        flex-basis: 58px;
+        border-radius: 14px;
+    }
+
+    .encabezado > header .marca-texto h1 {
+        font-size: clamp(1.2rem, 5.2vw, 1.65rem);
+    }
+
+    .marca-descripcion {
+        font-size: .76rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .marca-identidad {
+        gap: 9px;
+    }
+
+    .marca-logo {
+        width: 48px;
+        height: 48px;
+        flex-basis: 48px;
+    }
+
+    .encabezado > header .marca-texto h1 {
+        font-size: 1.12rem;
+    }
+
+    .marca-descripcion {
+        font-size: .7rem;
+    }
 }
 
 button.btn-login {

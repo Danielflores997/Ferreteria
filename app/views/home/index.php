@@ -31,10 +31,12 @@
                 <?php else: ?>
                     <?php foreach ($productos as $row): ?>
                         <div class="item">
-                            <span class="titulo-item"><?= e($row['nombreProductos']) ?></span>
-                            <img class="img-catalogo" src="<?= e(productImageUrl($row['imagen'])) ?>" alt="<?= e($row['nombreProductos']) ?>">
-                            <span class="descripcion-item"><?= e($row['descripcionProducto'] ?? '') ?></span>
-                            <span class="vendedor-item">Vendido por: <?= e($row['tenantNombre'] ?? 'Sin información') ?></span>
+                            <a class="producto-card-detalle" href="<?= url('home/producto/' . (int)$row['idProducto']) ?>">
+                                <span class="titulo-item"><?= e($row['nombreProductos']) ?></span>
+                                <img class="img-catalogo" src="<?= e(productImageUrl($row['imagen'])) ?>" alt="<?= e($row['nombreProductos']) ?>">
+                                <span class="descripcion-item"><?= e($row['descripcionProducto'] ?? '') ?></span>
+                                <span class="vendedor-item">Vendido por: <?= e($row['tenantNombre'] ?? 'Sin información') ?></span>
+                            </a>
                             <span class="precio-item">$ <?= money($row['valorProducto']) ?></span>
                             <button class="boton-item"
                                 data-titulo="<?= e($row['nombreProductos']) ?>"
