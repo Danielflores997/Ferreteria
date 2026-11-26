@@ -11,7 +11,7 @@
 <body>
 <div class="encabezado">
     <header>
-        <div class="titulo"><h1>FERRETERÍAS MULTI-TENANT</h1></div>
+        <div class="titulo"><h1>FERRETERÍA MULTI-TENANT</h1></div>
         <div class="logo"><img src="<?= asset('imagenes/ferreteria.jpeg') ?>" alt="logo"></div>
     </header>
     <nav class="navbar"><div class="lista">

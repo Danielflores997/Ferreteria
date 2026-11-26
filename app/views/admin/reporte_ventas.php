@@ -14,7 +14,7 @@ th{background:#eee}
 <body>
 <button class="no-print" onclick="window.print()">Imprimir / PDF</button>
 <a class="no-print" href="<?= url('admin/reporteVentas') ?>">CSV</a>
-<h1>Reporte de Ventas — Ferreterías Multi-Tenant</h1>
+<h1>Reporte de Ventas — Ferretería Multi-Tenant</h1>
 <p>Generado: <?= date('Y-m-d H:i') ?></p>
 <table>
 <tr><th>ID</th><th>Fecha</th><th>Código</th><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Total</th></tr>

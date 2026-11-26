@@ -1,11 +1,11 @@
 <link rel="stylesheet" href="<?= asset('css/menu.css?v=' . filemtime(PUBLIC_PATH . '/css/menu.css')) ?>">
 <div class="encabezado">
     <header class="marca-header">
-        <a class="marca-identidad" href="<?= url('home/index') ?>" aria-label="Ir al catálogo de Ferreterías Multi-Tenant">
+        <a class="marca-identidad" href="<?= url('home/index') ?>" aria-label="Ir al catálogo de Ferretería Multi-Tenant">
             <span class="marca-logo"><img src="<?= asset('imagenes/ferreteria.jpeg') ?>" alt=""></span>
             <span class="marca-texto">
                 <span class="marca-etiqueta">MARKETPLACE</span>
-                <h1>Ferreterías Multi-Tenant</h1>
+                <h1>Ferretería Multi-Tenant</h1>
                 <span class="marca-descripcion">Todo para tus proyectos, en un solo lugar</span>
             </span>
         </a>

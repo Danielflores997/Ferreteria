@@ -1,6 +1,6 @@
 <footer>
     <link rel="stylesheet" href="<?= asset('css/footer.css') ?>">
-    <h4>Ferreterías Multi-Tenant</h4>
+    <h4>Ferretería Multi-Tenant</h4>
     <div class="enlaces">
         <ul>
             <li><a href="<?= url('contacto/index') ?>">Contacto</a></li>
@@ -15,7 +15,7 @@
             <a href="#"><i class="fab fa-instagram"></i></a>
             <a href="#"><i class="fab fa-twitter"></i></a>
             <a href="#"><i class="fab fa-whatsapp"></i></a>
-            <p>Derechos de autor &copy; <?= date('Y') ?> Ferreterías Multi-Tenant. Todos los derechos reservados.</p>
+            <p>Derechos de autor &copy; <?= date('Y') ?> Ferretería Multi-Tenant. Todos los derechos reservados.</p>
         </div>
     </div>
 </footer>
